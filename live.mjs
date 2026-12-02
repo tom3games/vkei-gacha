@@ -19,7 +19,7 @@ for (const [name, bt, opts] of [['chromium', chromium, {}], ['webkit', webkit, {
   await p.click('#bTen'); await p.waitForSelector('#vReveal:not([hidden])'); await p.click('#bSkip'); await p.waitForFunction(() => vk.R && vk.R.done, null, { timeout: 15000 }); await p.waitForTimeout(500)
   const cards = await p.evaluate(() => vk.B.length + ' bands, draws=' + vk.S.draws); out.push(name + ': ' + cards)
   await p.screenshot({ path: `shots/live-${name}.png` })
-  const og = await p.evaluate(async () => { const r = await fetch(document.querySelector('meta[property="og:image"]').content); return r.status + ' ' + r.headers.get('content-type') })
+  const og = await p.evaluate(async () => { const r = await fetch('og.png'); return r.status + ' ' + r.headers.get('content-type') })
   out.push(`${name}: og=${og} errors=${errs.length ? errs.join(' | ') : 'none'}`)
   await b.close()
 }

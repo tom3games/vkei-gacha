@@ -1,0 +1,1389 @@
+{
+ "version": 1,
+ "checked": "2026-12-02",
+ "bands": [
+  {
+   "id": "band_0001",
+   "name": "X JAPAN",
+   "reading": "エックスジャパン",
+   "latin": null,
+   "formed": 1982,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/X_JAPAN",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.xjapan.com/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1997年に解散、2007年に再結成",
+   "image": {
+    "src": "img/x-japan.webp",
+    "title": "File:Xjapan hongkong2.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Xjapan_hongkong2.jpg",
+    "author": "Jase The Bass",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0002",
+   "name": "DEAD END",
+   "reading": "デッドエンド",
+   "latin": null,
+   "formed": 1984,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/DEAD_END_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1984年に結成、1990年に活動を止め、2009年に再結成（メンバー欄の在籍期間が「2009-」で続いている）",
+   "image": null
+  },
+  {
+   "id": "band_0003",
+   "name": "ZI:KILL",
+   "reading": "ジキル",
+   "latin": null,
+   "formed": 1987,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/ZI%3AKILL",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1987年11月結成、1994年3月解散",
+   "image": null
+  },
+  {
+   "id": "band_0004",
+   "name": "GLAY",
+   "reading": "グレイ",
+   "latin": null,
+   "formed": 1988,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/GLAY",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.glay.co.jp/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "image": {
+    "src": "img/glay.webp",
+    "title": "File:MTV VMAJ 2014 Glay (2).jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:MTV_VMAJ_2014_Glay_(2).jpg",
+    "author": "TAKA@P.P.R.S",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0005",
+   "name": "LUNA SEA",
+   "reading": "ルナシー",
+   "latin": null,
+   "formed": 1989,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/LUNA_SEA",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.lunasea.jp/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2000年に終幕、2010年に活動再開",
+   "image": {
+    "src": "img/luna-sea.webp",
+    "title": "File:Luna Sea in 2010.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Luna_Sea_in_2010.jpg",
+    "author": "E. Jones",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0006",
+   "name": "SIAM SHADE",
+   "reading": "シャムシェイド",
+   "latin": null,
+   "aka": [
+    "シャム"
+   ],
+   "formed": 1989,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/SIAM_SHADE",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2002年解散、2007年に再結成ライブ、以降断続的に活動。現状の記載が一意でないため空欄",
+   "image": null
+  },
+  {
+   "id": "band_0007",
+   "name": "La'cryma Christi",
+   "reading": "ラクリマ・クリスティー",
+   "latin": null,
+   "formed": 1991,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/La'cryma_Christi",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.lacrymachristi.jp/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2007年解散、2009年に再結成、2025年に4人で再結成を発表",
+   "image": null
+  },
+  {
+   "id": "band_0008",
+   "name": "黒夢",
+   "reading": "くろゆめ",
+   "latin": null,
+   "formed": 1991,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%A4%A2",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1999年に無期限の活動停止、のち再結成を重ね、メンバー欄で2025年から活動中",
+   "image": null
+  },
+  {
+   "id": "band_0009",
+   "name": "MALICE MIZER",
+   "reading": "マリスミゼル",
+   "latin": null,
+   "aka": [
+    "マリス"
+   ],
+   "formed": 1992,
+   "status": "hiatus",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/MALICE_MIZER",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "http://www.malice-mizer.co.jp/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2001年12月31日をもって活動休止（2014年に3人で一夜限りの共演）",
+   "image": {
+    "src": "img/malice-mizer.webp",
+    "title": "File:MALICE MIZER session DSV.png",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:MALICE_MIZER_session_DSV.png",
+    "author": "David kls",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0010",
+   "name": "PENICILLIN",
+   "reading": "ペニシリン",
+   "latin": null,
+   "formed": 1992,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/PENICILLIN",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0011",
+   "name": "cali≠gari",
+   "reading": "カリガリ",
+   "latin": null,
+   "formed": 1993,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Cali%E2%89%A0gari",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.missitsu.com/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2026年3月に「2028年9月10日をもって解散」を発表（解散日は未来）",
+   "image": null
+  },
+  {
+   "id": "band_0012",
+   "name": "Plastic Tree",
+   "reading": "プラスティックトゥリー",
+   "latin": null,
+   "aka": [
+    "プラ",
+    "プラトゥリ",
+    "プラツリ"
+   ],
+   "formed": 1993,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Plastic_Tree",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2024年にアルバムを発売",
+   "image": null
+  },
+  {
+   "id": "band_0013",
+   "name": "ROUAGE",
+   "reading": "ルアージュ",
+   "latin": null,
+   "formed": 1993,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/ROUAGE",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1993年12月結成、2001年解散（Wikipediaのカテゴリ「2001年に解散した音楽グループ」）",
+   "image": null
+  },
+  {
+   "id": "band_0014",
+   "name": "SHAZNA",
+   "reading": "シャズナ",
+   "latin": null,
+   "formed": 1993,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/SHAZNA",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2017年に再始動",
+   "image": null
+  },
+  {
+   "id": "band_0015",
+   "name": "PIERROT",
+   "reading": "ピエロ",
+   "latin": null,
+   "formed": 1994,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/PIERROT",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1994年結成、解散後の2014年に期間限定のファンクラブ",
+   "image": null
+  },
+  {
+   "id": "band_0016",
+   "name": "SOPHIA",
+   "reading": "ソフィア",
+   "latin": null,
+   "formed": 1994,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/SOPHIA_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "活動期間は1994年から2013年、2022年に活動再開（infobox）",
+   "image": null
+  },
+  {
+   "id": "band_0017",
+   "name": "Janne Da Arc",
+   "reading": "ジャンヌダルク",
+   "latin": null,
+   "aka": [
+    "ジャンヌ",
+    "JDA"
+   ],
+   "formed": 1996,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Janne_Da_Arc",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.janne.co.jp/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2019年4月に解散を発表",
+   "image": null
+  },
+  {
+   "id": "band_0018",
+   "name": "DIR EN GREY",
+   "reading": "ディル・アン・グレイ",
+   "latin": null,
+   "formed": 1997,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/DIR_EN_GREY",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://direngrey.co.jp/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "image": {
+    "src": "img/dir-en-grey.webp",
+    "title": "File:DEG Zenith.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:DEG_Zenith.jpg",
+    "author": "Gorkab Nitrix(fr.wikipedia)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0019",
+   "name": "MUCC",
+   "reading": "ムック",
+   "latin": null,
+   "formed": 1997,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/MUCC",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://55-69.com/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2024年に新シングルを発売",
+   "image": null
+  },
+  {
+   "id": "band_0020",
+   "name": "Raphael",
+   "reading": "ラファエル",
+   "latin": null,
+   "formed": 1997,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Raphael_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2016年11月1日に解散",
+   "image": null
+  },
+  {
+   "id": "band_0021",
+   "name": "D'espairsRay",
+   "reading": "ディスパーズレイ",
+   "latin": null,
+   "aka": [
+    "ディスパ"
+   ],
+   "formed": 1999,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/D'espairsRay",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2011年解散、2025年に再集結を発表、2026年にワンマン公演",
+   "image": {
+    "src": "img/despairsray.webp",
+    "title": "File:D'espairsRay Jrock revolution.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:D%27espairsRay_Jrock_revolution.jpg",
+    "author": "Bryan Chan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0022",
+   "name": "Dué le quartz",
+   "reading": "デュール クォーツ",
+   "latin": null,
+   "formed": 1999,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Du%C3%A9_le_quartz",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "1999年2月14日から2002年9月22日",
+   "image": null
+  },
+  {
+   "id": "band_0023",
+   "name": "JILS",
+   "reading": "ジルス",
+   "latin": null,
+   "formed": 1999,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/JILS",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2007年に活動終了・無期限活動停止（カテゴリは2007年に解散）。2011年に期間限定の復活",
+   "image": null
+  },
+  {
+   "id": "band_0024",
+   "name": "Psycho le Cému",
+   "reading": "サイコ・ル・シェイム",
+   "latin": null,
+   "formed": 1999,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Psycho_le_Cemu",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2014年に活動再開、2025年にフェスを開催",
+   "image": null
+  },
+  {
+   "id": "band_0025",
+   "name": "NIGHTMARE",
+   "reading": "ナイトメア",
+   "latin": null,
+   "formed": 2000,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2000年1月1日結成。2011年以降は英字表記が多い。2024〜2025年にツアー",
+   "image": {
+    "src": "img/nightmare.webp",
+    "title": "File:NIGHTMARE-AnimeMatsuri2014.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:NIGHTMARE-AnimeMatsuri2014.jpg",
+    "author": "KodouBT",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0026",
+   "name": "Kra",
+   "reading": "ケラ",
+   "latin": null,
+   "formed": 2001,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Kra",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0027",
+   "name": "the GazettE",
+   "reading": "ガゼット",
+   "latin": null,
+   "formed": 2002,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/The_GazettE",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://the-gazette.com/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2022年に結成20周年公演、2026年の記載でもバンドとしての活動が続いている",
+   "image": {
+    "src": "img/the-gazette.webp",
+    "title": "File:TheGazette 04292016 3 (cropped).jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:TheGazette_04292016_3_(cropped).jpg",
+    "author": "May S. Young",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0028",
+   "name": "exist†trace",
+   "reading": "イグジスト・トレイス",
+   "latin": null,
+   "formed": 2003,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Exist%E2%80%A0trace",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0029",
+   "name": "アンティック-珈琲店-",
+   "reading": "アンティック・カフェ",
+   "latin": "ANTIC CAFE",
+   "aka": [
+    "An Cafe",
+    "アンカフェ"
+   ],
+   "formed": 2003,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF-%E7%8F%88%E7%90%B2%E5%BA%97-",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2019年に活動休止、2022年に再開を発表",
+   "image": null
+  },
+  {
+   "id": "band_0030",
+   "name": "シド",
+   "reading": null,
+   "latin": "SID",
+   "formed": 2003,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%89_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://sid-web.info/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2023年1月にライブ活動を再開",
+   "image": {
+    "src": "img/sid.webp",
+    "title": "File:SID Singapore.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:SID_Singapore.jpg",
+    "author": "KodouBT",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0031",
+   "name": "girugamesh",
+   "reading": "ギルガメッシュ",
+   "latin": null,
+   "formed": 2004,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Girugamesh",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2004年3月に活動開始、2016年7月に解散",
+   "image": null
+  },
+  {
+   "id": "band_0032",
+   "name": "lynch.",
+   "reading": "リンチ",
+   "latin": null,
+   "formed": 2004,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Lynch.",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2022年9月に活動再開",
+   "image": null
+  },
+  {
+   "id": "band_0033",
+   "name": "Phantasmagoria",
+   "reading": "ファンタスマゴリア",
+   "latin": null,
+   "aka": [
+    "ファンタス",
+    "孫",
+    "マゴマゴ"
+   ],
+   "formed": 2004,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Phantasmagoria",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2010年4月5日の公演で解散（限定復活の公演を挟む）",
+   "image": null
+  },
+  {
+   "id": "band_0034",
+   "name": "アリス九號.",
+   "reading": null,
+   "latin": "Alice Nine.",
+   "aka": [
+    "A9",
+    "アリスナイン"
+   ],
+   "formed": 2004,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E4%B9%9D%E8%99%9F.",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2015〜2019年はA9名義。2019年に現名義へ戻した",
+   "image": {
+    "src": "img/alice-nine.webp",
+    "title": "File:Alicenine.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Alicenine.jpg",
+    "author": "loosepunctuation",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0035",
+   "name": "ゴールデンボンバー",
+   "reading": null,
+   "latin": "golden bomber",
+   "aka": [
+    "金爆",
+    "きんばく"
+   ],
+   "formed": 2004,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%83%9C%E3%83%B3%E3%83%90%E3%83%BC_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "エアーバンド。2004年から活動中（infobox）",
+   "image": {
+    "src": "img/golden-bomber.webp",
+    "title": "File:Golden Bomber Japan Expo.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Golden_Bomber_Japan_Expo.jpg",
+    "author": "Modernskye",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0036",
+   "name": "彩冷える",
+   "reading": "アヤビエ",
+   "latin": null,
+   "formed": 2004,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E5%86%B7%E3%81%88%E3%82%8B",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://ayabie.info/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2010年に活動休止、2019年に再開、2025年5月6日に解散",
+   "image": null
+  },
+  {
+   "id": "band_0037",
+   "name": "NoGoD",
+   "reading": "ノーゴッド",
+   "latin": null,
+   "formed": 2005,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/NoGoD",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2024年にツアーを開催",
+   "image": null
+  },
+  {
+   "id": "band_0038",
+   "name": "Sadie",
+   "reading": "サディ",
+   "latin": null,
+   "formed": 2005,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Sadie_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2015年に活動休止、2023年に活動再開",
+   "image": null
+  },
+  {
+   "id": "band_0039",
+   "name": "Mix Speaker's,Inc.",
+   "reading": "ミックス・スピーカーズ・インク",
+   "latin": null,
+   "formed": 2006,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Mix_Speaker's%2CInc.",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2018年2月25日に解散",
+   "image": null
+  },
+  {
+   "id": "band_0040",
+   "name": "ダウト",
+   "reading": "だうと",
+   "latin": null,
+   "formed": 2006,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A6%E3%83%88_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.d-out.info/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2006年に活動開始、2007年に本格始動（infobox 2006年-）",
+   "image": null
+  },
+  {
+   "id": "band_0041",
+   "name": "9GOATS BLACK OUT",
+   "reading": "ナインゴーツ・ブラックアウト",
+   "latin": null,
+   "formed": 2007,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/9GOATS_BLACK_OUT",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2013年に解散",
+   "image": null
+  },
+  {
+   "id": "band_0042",
+   "name": "DaizyStripper",
+   "reading": "デイジーストリッパー",
+   "latin": null,
+   "formed": 2007,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/DaizyStripper",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2013年末に一時活動休止。現状の記載を確かめきれず空欄",
+   "image": {
+    "src": "img/daizystripper.webp",
+    "title": "File:DaisyStripper at Animethon.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:DaisyStripper_at_Animethon.jpg",
+    "author": "Ceasol",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0043",
+   "name": "SuG",
+   "reading": "サグ",
+   "latin": null,
+   "formed": 2007,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/SuG",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "現状の記載を確かめきれず空欄",
+   "image": {
+    "src": "img/sug.webp",
+    "title": "File:SuG in Bangkok (2010).jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:SuG_in_Bangkok_(2010).jpg",
+    "author": "SuG3939",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0044",
+   "name": "The studs",
+   "reading": "スタッズ",
+   "latin": null,
+   "formed": 2007,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/The_studs",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2009年夏に活動休止（カテゴリは解散）。記載が割れるため空欄",
+   "image": null
+  },
+  {
+   "id": "band_0045",
+   "name": "Versailles",
+   "reading": "ヴェルサイユ",
+   "latin": null,
+   "formed": 2007,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Versailles_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "休止を経て2026年に活動再開、同年の海外フェス出演が決定",
+   "image": {
+    "src": "img/versailles.webp",
+    "title": "File:Versailles 001.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Versailles_001.jpg",
+    "author": "Kira-san",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0046",
+   "name": "vistlip",
+   "reading": "ヴィストリップ",
+   "latin": null,
+   "formed": 2007,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Vistlip",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "現状の記載を確かめきれず空欄",
+   "image": {
+    "src": "img/vistlip.webp",
+    "title": "File:Vistlip 20090702 Japan Expo 01.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Vistlip_20090702_Japan_Expo_01.jpg",
+    "author": "Georges Seguin (Okki)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0047",
+   "name": "己龍",
+   "reading": "きりゅう",
+   "latin": null,
+   "formed": 2007,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E5%B7%B1%E9%BE%8D",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2007年9月17日結成、2007年から活動中（infobox）",
+   "image": null
+  },
+  {
+   "id": "band_0048",
+   "name": "摩天楼オペラ",
+   "reading": "まてんろうオペラ",
+   "latin": null,
+   "formed": 2007,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E6%91%A9%E5%A4%A9%E6%A5%BC%E3%82%AA%E3%83%9A%E3%83%A9",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.matenrou-opera.net/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2026年5月に19周年ライブ",
+   "image": {
+    "src": "img/matenrou-opera.webp",
+    "title": "File:摩天楼オペラ ライブ写真.png",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:%E6%91%A9%E5%A4%A9%E6%A5%BC%E3%82%AA%E3%83%9A%E3%83%A9_%E3%83%A9%E3%82%A4%E3%83%96%E5%86%99%E7%9C%9F.png",
+    "author": "Ttt-mtr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0049",
+   "name": "R指定",
+   "reading": "アールしてい",
+   "latin": null,
+   "formed": 2008,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/R%E6%8C%87%E5%AE%9A_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://r-shitei.online/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2019年まで活動、2025年4月に活動再開を発表",
+   "image": null
+  },
+  {
+   "id": "band_0050",
+   "name": "Royz",
+   "reading": "ロイズ",
+   "latin": null,
+   "formed": 2009,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Royz",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2016〜2017年にメンバーの活動休止。現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0051",
+   "name": "ViViD",
+   "reading": "ヴィヴィッド",
+   "latin": null,
+   "formed": 2009,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/ViViD_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2015年解散、2025年から1年限定で活動再開。期間後の現状が確かめられず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0052",
+   "name": "Blu-BiLLioN",
+   "reading": "ブルービリオン",
+   "latin": null,
+   "formed": 2010,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Blu-BiLLioN",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2021年4月17日に解散",
+   "image": null
+  },
+  {
+   "id": "band_0053",
+   "name": "DIAURA",
+   "reading": "ディオーラ",
+   "latin": null,
+   "formed": 2010,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/DIAURA",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2019年9月に再始動",
+   "image": null
+  },
+  {
+   "id": "band_0054",
+   "name": "DEZERT",
+   "reading": "デザート",
+   "latin": null,
+   "formed": 2011,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/DEZERT",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "「2011年に結成」。前身の結成は2010年12月。現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0055",
+   "name": "The Raid.",
+   "reading": "レイド",
+   "latin": null,
+   "formed": 2011,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/The_Raid.",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2011年7月27日結成。現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0056",
+   "name": "ユナイト",
+   "reading": "ユナイト",
+   "latin": null,
+   "formed": 2011,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%88_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2011年2月1日結成。現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0057",
+   "name": "GOTCHAROCKA",
+   "reading": "ガチャロッカ",
+   "latin": null,
+   "formed": 2012,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/GOTCHAROCKA",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "カテゴリ「2012年に結成した音楽グループ」。現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0058",
+   "name": "Jupiter",
+   "reading": "ジュピター",
+   "latin": null,
+   "formed": 2013,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Jupiter_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2024年に再結成ライブの情報が解禁",
+   "image": {
+    "src": "img/jupiter.webp",
+    "title": "File:Jupiter live 2015.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_live_2015.jpg",
+    "author": "David kls",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0059",
+   "name": "アルルカン",
+   "reading": null,
+   "latin": "ΛrlequiΩ",
+   "formed": 2013,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%AB%E3%82%AB%E3%83%B3_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2026年にドラムの加入を発表",
+   "image": null
+  },
+  {
+   "id": "band_0060",
+   "name": "RAZOR",
+   "reading": "レザー",
+   "latin": null,
+   "formed": 2016,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/RAZOR",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2016年に東京で結成。現状の記載を確かめきれず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0061",
+   "name": "キズ",
+   "reading": null,
+   "latin": null,
+   "formed": 2017,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%BA_(%E3%83%90%E3%83%B3%E3%83%89)",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "2017年始動、2026年にリリース予定が出ている",
+   "image": null
+  },
+  {
+   "id": "band_0062",
+   "name": "BUCK-TICK",
+   "reading": "バクチク",
+   "latin": null,
+   "formed": null,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/BUCK-TICK",
+     "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://buck-tick.com/",
+     "label": "公式サイト"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "結成年は「1984年春に前身を結成」と「活動期間1985年-」で記載が割れるため空欄。公式サイトに2026年のツアーと新曲の告知がある",
+   "image": null
+  },
+  {
+   "id": "band_0063",
+   "name": "BugLug",
+   "reading": "バグラグ",
+   "latin": null,
+   "formed": null,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/BugLug",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "結成年・現状とも取得した範囲で確かめられず空欄",
+   "image": null
+  },
+  {
+   "id": "band_0064",
+   "name": "FANATIC◇CRISIS",
+   "reading": "ファナティック クライシス",
+   "latin": null,
+   "aka": [
+    "FtC"
+   ],
+   "formed": null,
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/FANATIC%E2%97%87CRISIS",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "結成年は取得した範囲で確かめられず空欄。2025年5月15日に活動再開、2026年にライブ開催",
+   "image": null
+  },
+  {
+   "id": "band_0065",
+   "name": "Kagrra,",
+   "reading": "カグラ",
+   "latin": null,
+   "formed": null,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Kagrra%2C",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "前身「CROW」の結成は1998年、Kagrra名義でのデビューは2000年のため結成年は空欄。2011年3月3日に解散",
+   "image": {
+    "src": "img/kagrra.webp",
+    "title": "File:Kagrraband.jpg",
+    "fileUrl": "https://commons.wikimedia.org/wiki/File:Kagrraband.jpg",
+    "author": "Rodrigo Esper from Rio de Janeiro, Brasil",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checked": "2026-12-02"
+   }
+  },
+  {
+   "id": "band_0066",
+   "name": "Laputa",
+   "reading": "ラピュータ",
+   "latin": null,
+   "formed": null,
+   "status": "disbanded",
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/Laputa",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "結成年は取得した範囲で確かめられず空欄。解散時のメンバーの記載あり",
+   "image": null
+  },
+  {
+   "id": "band_0067",
+   "name": "MERRY",
+   "reading": "メリー",
+   "latin": null,
+   "formed": null,
+   "status": null,
+   "sources": [
+    {
+     "url": "https://ja.wikipedia.org/wiki/MERRY",
+     "label": "Wikipedia（日本語版）"
+    }
+   ],
+   "checked": "2026-12-02",
+   "note": "結成年・現状とも取得した範囲で確かめられず空欄。2013年に一時的に活動休止した記載あり",
+   "image": null
+  }
+ ]
+}

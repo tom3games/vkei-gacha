@@ -206,8 +206,8 @@ var Card = (function () {
       ctx.font = '700 12px ' + SANS; ctx.fillStyle = '#d6d1cf'; ctx.textAlign = 'left';
       if (hasImg || band.formed == null) {
         ctx.fillText((T.formed || 'Formed') + '  ' + (band.formed == null ? (T.unknown || '?') : band.formed), 36, iy + 6);
-        ctx.textAlign = 'right'; ctx.fillText((T.status || 'Status') + '  ' + (T['st_' + band.status] || band.status), W0 - 36, iy + 6);
-      } else {   // 結成年は窓の大きな数字で見せているので、行には活動状況だけ
+        if (band.status) { ctx.textAlign = 'right'; ctx.fillText((T.status || 'Status') + '  ' + (T['st_' + band.status] || band.status), W0 - 36, iy + 6) }
+      } else if (band.status) {   // 結成年は窓の大きな数字で見せているので、行には活動状況だけ（確認中の組は行を出さない）
         ctx.textAlign = 'center'; ctx.fillText((T.status || 'Status') + '  ' + (T['st_' + band.status] || band.status), W0 / 2, iy + 6);
       }
       ctx.textAlign = 'center'; ctx.font = '700 8.5px ' + SANS; ctx.fillStyle = '#7f787b';

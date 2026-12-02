@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   window.__jsUp = true;
-  var VERSION = 1, KEY = 'vkeiGacha1';
+  var VERSION = 3, KEY = 'vkeiGacha1';
   var SITE = 'https://tom3games.com/play/vkei-gacha/';
   var $ = function (id) { return document.getElementById(id) };
   var S = { draws: 0, own: {}, lang: null, mute: false };

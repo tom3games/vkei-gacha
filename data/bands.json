@@ -131,15 +131,19 @@
     "シャム"
    ],
    "formed": 1989,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/SIAM_SHADE",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.natchin.com/information/2024/11/post-15.php",
+     "label": "メンバー公式サイト（2024年11月の声明: 今後も活動と表明）。2025年2月9日にSOPHIAと合同ライブ"
     }
    ],
    "checked": "2026-12-02",
-   "note": "2002年解散、2007年に再結成ライブ、以降断続的に活動。現状の記載が一意でないため空欄",
+   "note": "2024年11月の声明で今後も活動すると表明、2025年2月に合同ライブ",
    "image": null
   },
   {
@@ -218,15 +222,19 @@
    "reading": "ペニシリン",
    "latin": null,
    "formed": 1992,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/PENICILLIN",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.penicillin.jp/",
+     "label": "公式サイト（2026年11月のツアー告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "現状の記載を確かめきれず空欄",
+   "note": "公式サイトに TOUR 2026「BERSERKER」（2026年11〜12月）",
    "image": null
   },
   {
@@ -541,15 +549,19 @@
    "reading": "ケラ",
    "latin": null,
    "formed": 2001,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/Kra",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://kra.tokyo/",
+     "label": "公式サイト（2026年12月のライブ告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "現状の記載を確かめきれず空欄",
+   "note": "公式サイトに Kra LIVE 2026-2027 と2026-12-03のライブ",
    "image": null
   },
   {
@@ -587,15 +599,19 @@
    "reading": "イグジスト・トレイス",
    "latin": null,
    "formed": 2003,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/Exist%E2%80%A0trace",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "http://www.exist-trace.com/",
+     "label": "公式サイト（2027年1月のライブ告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "現状の記載を確かめきれず空欄",
+   "note": "公式サイトに2027/1/24出演・2027年ラテンアメリカツアーの告知",
    "image": null
   },
   {
@@ -886,7 +902,7 @@
     }
    ],
    "checked": "2026-12-02",
-   "note": "2013年末に一時活動休止。現状の記載を確かめきれず空欄",
+   "note": "公式サイトのライブ欄は空で、2022年以降のバンドの公演が確認できない。メンバー個別の活動のみ。状況は確認中",
    "image": {
     "src": "img/daizystripper.webp",
     "title": "File:DaisyStripper at Animethon.jpg",
@@ -911,7 +927,7 @@
     }
    ],
    "checked": "2026-12-02",
-   "note": "現状の記載を確かめきれず空欄",
+   "note": "2017年に無期限活動休止、2023年に期間限定で復活（Billboard JAPAN）。その後の状況が確認できず、状況は確認中",
    "image": {
     "src": "img/sug.webp",
     "title": "File:SuG in Bangkok (2010).jpg",
@@ -928,7 +944,7 @@
    "reading": "スタッズ",
    "latin": null,
    "formed": 2007,
-   "status": null,
+   "status": "disbanded",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/The_studs",
@@ -936,7 +952,7 @@
     }
    ],
    "checked": "2026-12-02",
-   "note": "2009年夏に活動休止（カテゴリは解散）。記載が割れるため空欄",
+   "note": "本文は2009年夏に活動休止、カテゴリは2009年に解散、ボーカルは2010年に死去（Wikipedia）。活動していないため解散扱い",
    "image": null
   },
   {
@@ -970,15 +986,19 @@
    "reading": "ヴィストリップ",
    "latin": null,
    "formed": 2007,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/Vistlip",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://vistlip.com/",
+     "label": "公式サイト（2026年12月のライブ告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "現状の記載を確かめきれず空欄",
+   "note": "公式サイトに2026-12-04の主催イベント",
    "image": {
     "src": "img/vistlip.webp",
     "title": "File:Vistlip 20090702 Japan Expo 01.jpg",
@@ -1062,15 +1082,19 @@
    "reading": "ロイズ",
    "latin": null,
    "formed": 2009,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/Royz",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://royz-web.net/",
+     "label": "公式サイト（2026年12月のツアー告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "2016〜2017年にメンバーの活動休止。現状の記載を確かめきれず空欄",
+   "note": "公式サイトに ONEMAN TOUR「BEYOND THE DREAM」（2026年12月）",
    "image": null
   },
   {
@@ -1079,15 +1103,19 @@
    "reading": "ヴィヴィッド",
    "latin": null,
    "formed": 2009,
-   "status": null,
+   "status": "disbanded",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/ViViD_(%E3%83%90%E3%83%B3%E3%83%89)",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://utaten.com/news/index/68086",
+     "label": "UtaTen（2026-05-04 更新の記事: 1年限定の活動は2026-03-27 豊洲PIT公演で幕を閉じた）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "2015年解散、2025年から1年限定で活動再開。期間後の現状が確かめられず空欄",
+   "note": "2015年解散、2025年から1年限定で再開、2026年3月27日の公演で活動終了",
    "image": null
   },
   {
@@ -1130,15 +1158,19 @@
    "reading": "デザート",
    "latin": null,
    "formed": 2011,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/DEZERT",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.dezert.jp/",
+     "label": "公式サイト（15th ANNIVERSARY LIVE HOUSE TOUR 2026）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "「2011年に結成」。前身の結成は2010年12月。現状の記載を確かめきれず空欄",
+   "note": "公式サイトに2026年11〜12月のツアー",
    "image": null
   },
   {
@@ -1147,15 +1179,19 @@
    "reading": "レイド",
    "latin": null,
    "formed": 2011,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/The_Raid.",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://eplus.jp/sf/word/0000058722",
+     "label": "イープラス（ONEMAN LIVE 2026-12-04 名古屋）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "2011年7月27日結成。現状の記載を確かめきれず空欄",
+   "note": "チケットサイトに2026-12-04のワンマン。公式サイトの所在も確認",
    "image": null
   },
   {
@@ -1164,15 +1200,19 @@
    "reading": "ユナイト",
    "latin": null,
    "formed": 2011,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%88_(%E3%83%90%E3%83%B3%E3%83%89)",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.unite-jp.com/",
+     "label": "公式サイト（16th Anniversary oneman live の告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "2011年2月1日結成。現状の記載を確かめきれず空欄",
+   "note": "公式サイトに2026年11月のライブ・16周年ワンマン",
    "image": null
   },
   {
@@ -1181,15 +1221,19 @@
    "reading": "ガチャロッカ",
    "latin": null,
    "formed": 2012,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/GOTCHAROCKA",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://www.livefans.jp/groups/263647",
+     "label": "LiveFans（14th anniversary tour 2026-08-29〜10-10）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "カテゴリ「2012年に結成した音楽グループ」。現状の記載を確かめきれず空欄",
+   "note": "14周年ツアーを2026年8〜10月に開催、JUNの生誕ライブが2026年11月",
    "image": null
   },
   {
@@ -1240,15 +1284,19 @@
    "reading": "レザー",
    "latin": null,
    "formed": 2016,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/RAZOR",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://razor-web.jp/",
+     "label": "公式サイト（10th ANNIVERSARY シングル・2026年の告知）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "2016年に東京で結成。現状の記載を確かめきれず空欄",
+   "note": "公式サイトに10周年シングルと年末ワンマンの告知",
    "image": null
   },
   {
@@ -1295,15 +1343,19 @@
    "reading": "バグラグ",
    "latin": null,
    "formed": null,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/BugLug",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "http://www.buglug.jp/",
+     "label": "公式サイト（2026年11月の告知・2027年2月のイベント）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "結成年・現状とも取得した範囲で確かめられず空欄",
+   "note": "公式サイトに2027-02-13のイベント告知",
    "image": null
   },
   {
@@ -1374,15 +1426,19 @@
    "reading": "メリー",
    "latin": null,
    "formed": null,
-   "status": null,
+   "status": "active",
    "sources": [
     {
      "url": "https://ja.wikipedia.org/wiki/MERRY",
      "label": "Wikipedia（日本語版）"
+    },
+    {
+     "url": "https://merryweb.jp/",
+     "label": "公式サイト（2026年11月の告知・2027年の公演）"
     }
    ],
    "checked": "2026-12-02",
-   "note": "結成年・現状とも取得した範囲で確かめられず空欄。2013年に一時的に活動休止した記載あり",
+   "note": "公式サイトに2027年1月10日公演の詳細",
    "image": null
   }
  ]

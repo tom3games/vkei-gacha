@@ -137,6 +137,12 @@ await t('詳細: 写真のクレジットとライセンスのリンクが出る
   expect(r.a.length >= 3 && r.a.some(h => /creativecommons\.org/.test(h)) && r.a.some(h => /commons\.wikimedia\.org/.test(h)) && r.a.some(h => /wikipedia\.org/.test(h)), JSON.stringify(r.a)); expect(/写真/.test(r.txt), '写真の表記')
   await p.screenshot({ path: ROOT + '/shots/v_detail.png' }); await p.click('#sDetail [data-close]')
 })
+await t('活動状況: 空の組は3組以下で理由の備考がある・埋めた組は出典が2つ以上。詳細は「確認中」', async () => {
+  const nul = D.bands.filter(b => !b.status); expect(nul.length <= 3 && nul.every(b => b.note), JSON.stringify(nul.map(b => b.name)))
+  const filled = D.bands.filter(b => b.status && b.sources.length < 2 && !b.sources.some(s => /wikipedia/.test(s.url))); expect(!filled.length, '出典なし ' + filled.map(b => b.name))
+  const bi = D.bands.findIndex(b => !b.status); await p.evaluate(bi => { vk.S.own[vk.B[bi].id] = { n: 1, best: 2, c: [0, 0, 1, 0, 0, 0] }; vk.openDetail(vk.B[bi], 2) }, bi); await wait(p, 400)
+  const tx = await p.evaluate(() => document.getElementById('detIn').textContent); expect(/確認中/.test(tx) && !/活動\s*不明/.test(tx), tx.slice(0, 80)); await p.click('#sDetail [data-close]')
+})
 await t('遊び方: レアリティの注意・非公式の明記・確率の表・クレジット', async () => {
   await p.evaluate(() => vk.openHow()); await wait(p, 300); const tx = await p.evaluate(() => document.getElementById('howIn').textContent)
   expect(/バンドの優劣ではありません/.test(tx) && /非公式のファン/.test(tx) && /50%/.test(tx) && /0\.5%/.test(tx) && /写真のクレジット/.test(tx), 'how'); await p.screenshot({ path: ROOT + '/shots/v_how.png' }); await p.click('#sHow [data-close]')

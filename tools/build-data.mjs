@@ -75,6 +75,27 @@ const ROWS = [
   ['BugLug', 'バグラグ', null, null, null, 'BugLug', null, null, [], '結成年・現状とも取得した範囲で確かめられず空欄'],
   ['MERRY', 'メリー', null, null, null, 'MERRY', null, null, [], '結成年・現状とも取得した範囲で確かめられず空欄。2013年に一時的に活動休止した記載あり'],
 ]
+
+// 活動状況の裏取り（2026-12-02）。出典: 公式サイトの最新告知・チケットサイト・報道。確かめられない組は null のまま（カードに状況の行を出さず、詳細で「確認中」）
+const FIX = {
+  'SIAM SHADE': ['active', 'https://www.natchin.com/information/2024/11/post-15.php', 'メンバー公式サイト（2024年11月の声明: 今後も活動と表明）。2025年2月9日にSOPHIAと合同ライブ', '2024年11月の声明で今後も活動すると表明、2025年2月に合同ライブ'],
+  'PENICILLIN': ['active', 'https://www.penicillin.jp/', '公式サイト（2026年11月のツアー告知）', '公式サイトに TOUR 2026「BERSERKER」（2026年11〜12月）'],
+  'Kra': ['active', 'https://kra.tokyo/', '公式サイト（2026年12月のライブ告知）', '公式サイトに Kra LIVE 2026-2027 と2026-12-03のライブ'],
+  'exist†trace': ['active', 'http://www.exist-trace.com/', '公式サイト（2027年1月のライブ告知）', '公式サイトに2027/1/24出演・2027年ラテンアメリカツアーの告知'],
+  'The studs': ['disbanded', null, null, '本文は2009年夏に活動休止、カテゴリは2009年に解散、ボーカルは2010年に死去（Wikipedia）。活動していないため解散扱い'],
+  'vistlip': ['active', 'https://vistlip.com/', '公式サイト（2026年12月のライブ告知）', '公式サイトに2026-12-04の主催イベント'],
+  'Royz': ['active', 'https://royz-web.net/', '公式サイト（2026年12月のツアー告知）', '公式サイトに ONEMAN TOUR「BEYOND THE DREAM」（2026年12月）'],
+  'ViViD': ['disbanded', 'https://utaten.com/news/index/68086', 'UtaTen（2026-05-04 更新の記事: 1年限定の活動は2026-03-27 豊洲PIT公演で幕を閉じた）', '2015年解散、2025年から1年限定で再開、2026年3月27日の公演で活動終了'],
+  'DEZERT': ['active', 'https://www.dezert.jp/', '公式サイト（15th ANNIVERSARY LIVE HOUSE TOUR 2026）', '公式サイトに2026年11〜12月のツアー'],
+  'The Raid.': ['active', 'https://eplus.jp/sf/word/0000058722', 'イープラス（ONEMAN LIVE 2026-12-04 名古屋）', 'チケットサイトに2026-12-04のワンマン。公式サイトの所在も確認'],
+  'ユナイト': ['active', 'https://www.unite-jp.com/', '公式サイト（16th Anniversary oneman live の告知）', '公式サイトに2026年11月のライブ・16周年ワンマン'],
+  'GOTCHAROCKA': ['active', 'https://www.livefans.jp/groups/263647', 'LiveFans（14th anniversary tour 2026-08-29〜10-10）', '14周年ツアーを2026年8〜10月に開催、JUNの生誕ライブが2026年11月'],
+  'RAZOR': ['active', 'https://razor-web.jp/', '公式サイト（10th ANNIVERSARY シングル・2026年の告知）', '公式サイトに10周年シングルと年末ワンマンの告知'],
+  'BugLug': ['active', 'http://www.buglug.jp/', '公式サイト（2026年11月の告知・2027年2月のイベント）', '公式サイトに2027-02-13のイベント告知'],
+  'MERRY': ['active', 'https://merryweb.jp/', '公式サイト（2026年11月の告知・2027年の公演）', '公式サイトに2027年1月10日公演の詳細'],
+  'DaizyStripper': [null, null, null, '公式サイトのライブ欄は空で、2022年以降のバンドの公演が確認できない。メンバー個別の活動のみ。状況は確認中'],
+  'SuG': [null, null, null, '2017年に無期限活動休止、2023年に期間限定で復活（Billboard JAPAN）。その後の状況が確認できず、状況は確認中'],
+}
 const meta = JSON.parse(fs.readFileSync(new URL('./image-meta.json', import.meta.url)))
 const IMG = { // slug -> Commons のファイル名
   'x-japan': 'Xjapan hongkong2.jpg', 'luna-sea': 'Luna Sea in 2010.jpg', glay: 'MTV VMAJ 2014 Glay (2).jpg', 'malice-mizer': 'MALICE MIZER session DSV.png',
@@ -91,6 +112,8 @@ ROWS.forEach((r, i) => {
   if (seen.has(key)) throw new Error('二重登録: ' + name); seen.add(key)
   const sources = [{ url: W(wt), label: WP }]
   if (off) sources.push({ url: off, label: '公式サイト' })
+  const fx = FIX[name]; let st = status, nt = note
+  if (fx) { st = fx[0]; nt = fx[3]; if (fx[1]) sources.push({ url: fx[1], label: fx[2] }) }
   let image = null
   if (slug) {
     const m = meta['ファイル:' + IMG[slug]]
@@ -98,7 +121,7 @@ ROWS.forEach((r, i) => {
     if (!/^(CC BY(-SA)? \d\.\d|CC0|Public domain)/.test(m.lic)) throw new Error('自由ライセンスでない: ' + slug + ' ' + m.lic)
     image = { src: 'img/' + slug + '.webp', title: 'File:' + IMG[slug], fileUrl: m.url, author: m.artist.replace(/^Original uploader was /, '').replace(/ at fr.wikipedia.*$/, '(fr.wikipedia)').trim(), license: m.lic, licenseUrl: LICURL[m.lic] || m.licUrl, checked: CHECKED }
   }
-  bands.push({ id: 'band_' + String(i + 1).padStart(4, '0'), name, reading, latin, aka: aka.length ? aka : undefined, formed, status, sources, checked: CHECKED, note: note || undefined, image })
+  bands.push({ id: 'band_' + String(i + 1).padStart(4, '0'), name, reading, latin, aka: aka.length ? aka : undefined, formed, status: st, sources, checked: CHECKED, note: nt || undefined, image })
 })
 fs.mkdirSync(new URL('../data/', import.meta.url), { recursive: true })
 fs.writeFileSync(new URL('../data/bands.json', import.meta.url), JSON.stringify({ version: 1, checked: CHECKED, bands }, null, 1))

@@ -136,7 +136,7 @@ var Card = (function () {
     } else {
       // 横書き。空白・ハイフンで最大2行
       var lines = [name];
-      if (name.length > 9) { var m = name.split(/(?<=[\s\-・])/); var best = null; for (var i = 1; i < m.length; i++) { var a = m.slice(0, i).join('').trim(), b = m.slice(i).join('').trim(); var d = Math.abs(a.length - b.length); if (!best || d < best.d) best = { a: a, b: b, d: d } } if (best) lines = [best.a, best.b] }
+      if (name.length > 9) { var m = name.replace(/([\s\-・])/g, '$1\u0000').replace(/\u0000$/, '').split('\u0000'); var best = null; for (var i = 1; i < m.length; i++) { var a = m.slice(0, i).join('').trim(), b = m.slice(i).join('').trim(); var d = Math.abs(a.length - b.length); if (!best || d < best.d) best = { a: a, b: b, d: d } } if (best) lines = [best.a, best.b] }
       var mw = ww - 18, px2 = 999;
       lines.forEach(function (l) { px2 = Math.min(px2, fit(ctx, l, '800 #px ' + SERIF, mw, lines.length > 1 ? 54 : 60, 11)) });
       var left = (hv || 0) % 3 === 1; ctx.font = '800 ' + px2 + 'px ' + SERIF; ctx.fillStyle = st.ink; ctx.textAlign = left ? 'left' : 'center'; ctx.textBaseline = 'middle';

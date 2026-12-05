@@ -44,7 +44,7 @@ VK.T = {
     rates: '刷りの出る確率', credits: '写真のクレジット', fanOnly: '公式写真・ロゴ・ジャケット・MV画像は使っていません。',
     shareText: function (b, r, n) { return n > 1 ? 'V系ガチャを10連で引いたら、' + r + 'が出た。\n' : 'V系ガチャで' + b + 'の' + r + 'を引いた。\n' },
     shareTag: '#V系ガチャ',
-    rarityLabel: '刷り', more: '他のバカゲーも遊ぶ',
+    rarityLabel: '刷り', more: '他のゲームも遊ぶ',
     dataNote: '収録', langBtn: 'EN',
     mute: '音', saved: '保存しました', failedSave: '保存できませんでした',
     loading: '幕が上がる', openSrc: '出典を開く'
